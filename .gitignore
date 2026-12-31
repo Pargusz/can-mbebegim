@@ -1,0 +1,7 @@
+# Sitenin çalışması için gerekmeyen dosyalar
+.claude/
+moon_earth_ascii.mp4
+render_earth_ascii.py
+bg_audio.m4a
+yedek/
+good_looking.mp3
